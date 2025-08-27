@@ -1,0 +1,45 @@
+{
+  "HALProvider": {
+    "Other Devices": {
+      "window": {
+        "visible": false
+      }
+    },
+    "Timing": {
+      "window": {
+        "visible": false
+      }
+    }
+  },
+  "NTProvider": {
+    "types": {
+      "/FMSInfo": "FMSInfo",
+      "/SmartDashboard/AutoChooser": "String Chooser",
+      "/SmartDashboard/Drivetrain": "Subsystem",
+      "/SmartDashboard/Intake": "Subsystem",
+      "/SmartDashboard/MyField": "Field2d",
+      "/SmartDashboard/Navx": "Gyro",
+      "/SmartDashboard/Shooter": "Subsystem",
+      "/SmartDashboard/Turn PID": "PIDController",
+      "/SmartDashboard/Turn TAG PID": "PIDController",
+      "/SmartDashboard/Turn-90": "Command",
+      "/SmartDashboard/Turn90": "Command"
+    },
+    "windows": {
+      "/SmartDashboard/MyField": {
+        "bottom": 1638,
+        "height": 8.051901817321777,
+        "left": 534,
+        "right": 3466,
+        "top": 291,
+        "width": 17.54825210571289,
+        "window": {
+          "visible": true
+        }
+      }
+    }
+  },
+  "NetworkTables View": {
+    "visible": false
+  }
+}
